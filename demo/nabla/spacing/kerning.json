@@ -1,0 +1,348 @@
+[
+  [
+    "АП",
+    {
+      "default": 0,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 40
+        }
+      ]
+    }
+  ],
+  [
+    "ВП",
+    {
+      "default": 0,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 40
+        }
+      ]
+    }
+  ],
+  [
+    "ЕП",
+    {
+      "default": 0,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 56
+        }
+      ]
+    }
+  ],
+  [
+    "КП",
+    {
+      "default": 0,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 40
+        }
+      ]
+    }
+  ],
+  [
+    "МП",
+    {
+      "default": 0,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 40
+        }
+      ]
+    }
+  ],
+  [
+    "НП",
+    {
+      "default": 0,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 40
+        }
+      ]
+    }
+  ],
+  [
+    "ОП",
+    {
+      "default": 0,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 175
+          },
+          "adjustment": 44
+        },
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 56
+        }
+      ]
+    }
+  ],
+  [
+    "ПА",
+    {
+      "default": 0,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 56
+        }
+      ]
+    }
+  ],
+  [
+    "ПВ",
+    {
+      "default": 0,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 40
+        }
+      ]
+    }
+  ],
+  [
+    "ПЕ",
+    {
+      "default": 0,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 175
+          },
+          "adjustment": 44
+        },
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 56
+        }
+      ]
+    }
+  ],
+  [
+    "ПК",
+    {
+      "default": 0,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 56
+        }
+      ]
+    }
+  ],
+  [
+    "ПМ",
+    {
+      "default": 0,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 40
+        }
+      ]
+    }
+  ],
+  [
+    "ПН",
+    {
+      "default": 0,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 40
+        }
+      ]
+    }
+  ],
+  [
+    "ПО",
+    {
+      "default": 0,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 175
+          },
+          "adjustment": 44
+        },
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 56
+        }
+      ]
+    }
+  ],
+  [
+    "ПП",
+    {
+      "default": 0,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 40
+        }
+      ]
+    }
+  ],
+  [
+    "ПР",
+    {
+      "default": 0,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 175
+          },
+          "adjustment": 44
+        },
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 56
+        }
+      ]
+    }
+  ],
+  [
+    "ПС",
+    {
+      "default": 0,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 40
+        }
+      ]
+    }
+  ],
+  [
+    "ПТ",
+    {
+      "default": 0,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 40
+        }
+      ]
+    }
+  ],
+  [
+    "ПХ",
+    {
+      "default": 0,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 40
+        }
+      ]
+    }
+  ],
+  [
+    "РП",
+    {
+      "default": 0,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 40
+        }
+      ]
+    }
+  ],
+  [
+    "СП",
+    {
+      "default": 0,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 40
+        }
+      ]
+    }
+  ],
+  [
+    "ТП",
+    {
+      "default": -50,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 14
+        }
+      ]
+    }
+  ],
+  [
+    "ХП",
+    {
+      "default": 0,
+      "masters": [
+        {
+          "location": {
+            "EDPT": 200
+          },
+          "adjustment": 40
+        }
+      ]
+    }
+  ]
+]

@@ -1,0 +1,85 @@
+[
+  {
+    "location": {
+      "wght": 400,
+      "opsz": 9
+    },
+    "glyphs": "hairline-400-9"
+  },
+  {
+    "location": {
+      "wght": 400,
+      "opsz": 144
+    },
+    "glyphs": "hairline-400-144"
+  },
+  {
+    "location": {
+      "wght": 900,
+      "opsz": 144
+    },
+    "glyphs": "hairline-900-144"
+  },
+  {
+    "location": {
+      "wght": 100,
+      "opsz": 9
+    },
+    "glyphs": "hairline-100-9"
+  },
+  {
+    "location": {
+      "wght": 100,
+      "opsz": 144
+    },
+    "glyphs": "hairline-100-144"
+  },
+  {
+    "location": {
+      "wght": 100,
+      "opsz": 9,
+      "SOFT": 100
+    },
+    "glyphs": "soft-100-9"
+  },
+  {
+    "location": {
+      "wght": 100,
+      "opsz": 144,
+      "SOFT": 100
+    },
+    "glyphs": "soft-100-144"
+  },
+  {
+    "location": {
+      "wght": 400,
+      "opsz": 9,
+      "SOFT": 100
+    },
+    "glyphs": "soft-400-9"
+  },
+  {
+    "location": {
+      "wght": 400,
+      "opsz": 144,
+      "SOFT": 100
+    },
+    "glyphs": "soft-400-144"
+  },
+  {
+    "location": {
+      "wght": 900,
+      "opsz": 9,
+      "SOFT": 100
+    },
+    "glyphs": "soft-900-9"
+  },
+  {
+    "location": {
+      "wght": 900,
+      "opsz": 144,
+      "SOFT": 100
+    },
+    "glyphs": "soft-900-144"
+  }
+]

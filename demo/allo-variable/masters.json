@@ -1,0 +1,54 @@
+[
+  {
+    "location": {
+      "wght": 100
+    },
+    "glyphs": "masters/light"
+  },
+  {
+    "location": {
+      "wght": 900
+    },
+    "glyphs": "masters/black"
+  },
+  {
+    "location": {
+      "ROND": 0
+    },
+    "glyphs": "masters/square"
+  },
+  {
+    "location": {
+      "ROND": 100
+    },
+    "glyphs": "masters/round"
+  },
+  {
+    "location": {
+      "wght": 900,
+      "ROND": 100
+    },
+    "glyphs": "masters/black-round"
+  },
+  {
+    "location": {
+      "wght": 100,
+      "ROND": 0
+    },
+    "glyphs": "masters/light-square"
+  },
+  {
+    "location": {
+      "wght": 100,
+      "ROND": 100
+    },
+    "glyphs": "masters/light-round"
+  },
+  {
+    "location": {
+      "wght": 900,
+      "ROND": 0
+    },
+    "glyphs": "masters/black-square"
+  }
+]

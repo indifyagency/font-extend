@@ -1,0 +1,146 @@
+name: Font Extend ZIPs
+
+on:
+  push:
+    tags:
+      - 'v[0-9]+.[0-9]+.[0-9]+'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: font-extend-zips-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build ${{ matrix.target }}
+    if: ${{ !github.event.deleted }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        target: [linux-x86_64, windows-x86_64, macos-arm64, macos-x86_64]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build archive
+        env:
+          TARGET: ${{ matrix.target }}
+        run: |
+          if ! command -v zstd >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y zstd
+          fi
+          python3 demo/bundle.py "dist/font-extend-$TARGET.zip" --target "$TARGET"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: font-extend-${{ matrix.target }}
+          path: dist/font-extend-${{ matrix.target }}.zip
+          if-no-files-found: error
+          compression-level: 0
+          overwrite: true
+
+  smoke:
+    name: Test ${{ matrix.target }}
+    needs: build
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - target: linux-x86_64
+            runner: ubuntu-24.04
+          - target: windows-x86_64
+            runner: windows-2025
+          - target: macos-arm64
+            runner: macos-15
+          - target: macos-x86_64
+            runner: macos-15-intel
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: font-extend-${{ matrix.target }}
+      - name: Run bundled Allo demo on Linux or macOS
+        if: runner.os != 'Windows'
+        shell: bash
+        env:
+          TARGET: ${{ matrix.target }}
+        run: |
+          unzip -q "font-extend-$TARGET.zip" -d "smoke test"
+          cd "smoke test/font-extend"
+          test -s demo/input/AlloVariable.ttf
+          test -s demo/input/OFL-Allo.txt
+          sh ./start-font-extend
+          sh ./start-font-extend -X utf8 demo/run.py
+          test -s demo/output/specimen.html
+          cmp demo/input/OFL-Allo.txt demo/output/Allo-Cyrillic-Trial.OFL.txt
+      - name: Run bundled Allo demo on Windows
+        if: runner.os == 'Windows'
+        shell: pwsh
+        env:
+          TARGET: ${{ matrix.target }}
+        run: |
+          Expand-Archive -LiteralPath "font-extend-$env:TARGET.zip" -DestinationPath 'smoke test'
+          Set-Location -LiteralPath 'smoke test/font-extend'
+          if (!(Test-Path -LiteralPath 'demo/input/AlloVariable.ttf' -PathType Leaf)) {
+            throw 'The packaged Allo font is missing.'
+          }
+          $license = Get-FileHash -LiteralPath 'demo/input/OFL-Allo.txt'
+          .\start-font-extend.cmd
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          .\runtime\python.exe -X utf8 .\demo\run.py
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          if (!(Test-Path -LiteralPath 'demo/output/specimen.html' -PathType Leaf)) {
+            throw 'The demo did not produce an HTML specimen.'
+          }
+          if ((Get-FileHash -LiteralPath 'demo/output/Allo-Cyrillic-Trial.OFL.txt').Hash -ne $license.Hash) {
+            throw 'The demo font license differs from the original.'
+          }
+
+  publish:
+    name: Publish GitHub release
+    if: github.event_name == 'push' && github.ref_type == 'tag'
+    needs: smoke
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: font-extend-*
+          path: dist
+          merge-multiple: true
+      - name: Upload assets and publish
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          assets=(dist/font-extend-{linux-x86_64,windows-x86_64,macos-arm64,macos-x86_64}.zip)
+          for asset in "${assets[@]}"; do
+            test -s "$asset"
+          done
+
+          # Listing releases with write access includes unfinished drafts from earlier attempts.
+          existing=$(gh api --paginate "repos/$GH_REPO/releases?per_page=100" |
+            jq -sc --arg tag "$GITHUB_REF_NAME" 'first(.[][] | select(.tag_name == $tag)) // empty')
+          if [[ -z "$existing" ]]; then
+            gh release create "$GITHUB_REF_NAME" --verify-tag --draft --generate-notes "${assets[@]}"
+          elif [[ $(jq -r '.draft' <<< "$existing") == true ]]; then
+            gh release upload "$GITHUB_REF_NAME" "${assets[@]}" --clobber
+          else
+            for asset in "${assets[@]}"; do
+              jq -e --arg name "${asset##*/}" \
+                'any(.assets[]; .name == $name and .state == "uploaded")' <<< "$existing" >/dev/null
+            done
+            echo "Release $GITHUB_REF_NAME is already published with all four archives."
+            exit 0
+          fi
+
+          gh release edit "$GITHUB_REF_NAME" --verify-tag --draft=false --prerelease=false --latest

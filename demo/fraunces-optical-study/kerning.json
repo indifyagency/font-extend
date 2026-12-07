@@ -1,0 +1,8 @@
+[
+  ["ТА", {
+    "default": -75,
+    "masters": [
+      {"location": {"wght": 100}, "adjustment": -100}
+    ]
+  }]
+]

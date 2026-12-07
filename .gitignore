@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+/demo/input/
+/demo/output/
+/work/
+/runtime/

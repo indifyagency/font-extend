@@ -1,0 +1,362 @@
+[
+  [
+    "АТ",
+    {
+      "default": -150,
+      "masters": [
+        {
+          "location": {
+            "wght": 100,
+            "ROND": 0
+          },
+          "adjustment": -175
+        },
+        {
+          "location": {
+            "wght": 100
+          },
+          "adjustment": -175
+        },
+        {
+          "location": {
+            "wght": 100,
+            "ROND": 100
+          },
+          "adjustment": -180
+        },
+        {
+          "location": {
+            "ROND": 0
+          },
+          "adjustment": -150
+        },
+        {
+          "location": {
+            "ROND": 100
+          },
+          "adjustment": -150
+        },
+        {
+          "location": {
+            "wght": 900,
+            "ROND": 0
+          },
+          "adjustment": -165
+        },
+        {
+          "location": {
+            "wght": 900
+          },
+          "adjustment": -150
+        },
+        {
+          "location": {
+            "wght": 900,
+            "ROND": 100
+          },
+          "adjustment": -140
+        }
+      ]
+    }
+  ],
+  [
+    "ТА",
+    {
+      "default": -160,
+      "masters": [
+        {
+          "location": {
+            "wght": 100,
+            "ROND": 0
+          },
+          "adjustment": -165
+        },
+        {
+          "location": {
+            "wght": 100
+          },
+          "adjustment": -165
+        },
+        {
+          "location": {
+            "wght": 100,
+            "ROND": 100
+          },
+          "adjustment": -165
+        },
+        {
+          "location": {
+            "ROND": 0
+          },
+          "adjustment": -155
+        },
+        {
+          "location": {
+            "ROND": 100
+          },
+          "adjustment": -165
+        },
+        {
+          "location": {
+            "wght": 900,
+            "ROND": 0
+          },
+          "adjustment": -170
+        },
+        {
+          "location": {
+            "wght": 900
+          },
+          "adjustment": -150
+        },
+        {
+          "location": {
+            "wght": 900,
+            "ROND": 100
+          },
+          "adjustment": -145
+        }
+      ]
+    }
+  ],
+  [
+    "РА",
+    {
+      "default": -120,
+      "masters": [
+        {
+          "location": {
+            "wght": 100,
+            "ROND": 0
+          },
+          "adjustment": -130
+        },
+        {
+          "location": {
+            "wght": 100
+          },
+          "adjustment": -135
+        },
+        {
+          "location": {
+            "wght": 100,
+            "ROND": 100
+          },
+          "adjustment": -135
+        },
+        {
+          "location": {
+            "ROND": 0
+          },
+          "adjustment": -120
+        },
+        {
+          "location": {
+            "ROND": 100
+          },
+          "adjustment": -130
+        },
+        {
+          "location": {
+            "wght": 900,
+            "ROND": 0
+          },
+          "adjustment": -125
+        },
+        {
+          "location": {
+            "wght": 900
+          },
+          "adjustment": -100
+        },
+        {
+          "location": {
+            "wght": 900,
+            "ROND": 100
+          },
+          "adjustment": -90
+        }
+      ]
+    }
+  ],
+  [
+    "СТ",
+    {
+      "default": -105,
+      "masters": [
+        {
+          "location": {
+            "wght": 100,
+            "ROND": 0
+          },
+          "adjustment": -190
+        },
+        {
+          "location": {
+            "wght": 100
+          },
+          "adjustment": -150
+        },
+        {
+          "location": {
+            "wght": 100,
+            "ROND": 100
+          },
+          "adjustment": -190
+        },
+        {
+          "location": {
+            "ROND": 0
+          },
+          "adjustment": -105
+        },
+        {
+          "location": {
+            "ROND": 100
+          },
+          "adjustment": -125
+        },
+        {
+          "location": {
+            "wght": 900,
+            "ROND": 0
+          },
+          "adjustment": 30
+        },
+        {
+          "location": {
+            "wght": 900
+          },
+          "adjustment": 0
+        },
+        {
+          "location": {
+            "wght": 900,
+            "ROND": 100
+          },
+          "adjustment": -15
+        }
+      ]
+    }
+  ],
+  [
+    "РТ",
+    {
+      "default": -85,
+      "masters": [
+        {
+          "location": {
+            "wght": 100,
+            "ROND": 0
+          },
+          "adjustment": -130
+        },
+        {
+          "location": {
+            "wght": 100
+          },
+          "adjustment": -145
+        },
+        {
+          "location": {
+            "wght": 100,
+            "ROND": 100
+          },
+          "adjustment": -145
+        },
+        {
+          "location": {
+            "ROND": 0
+          },
+          "adjustment": -85
+        },
+        {
+          "location": {
+            "ROND": 100
+          },
+          "adjustment": -100
+        },
+        {
+          "location": {
+            "wght": 900,
+            "ROND": 0
+          },
+          "adjustment": 30
+        },
+        {
+          "location": {
+            "wght": 900
+          },
+          "adjustment": 0
+        },
+        {
+          "location": {
+            "wght": 900,
+            "ROND": 100
+          },
+          "adjustment": -15
+        }
+      ]
+    }
+  ],
+  [
+    "ТО",
+    {
+      "default": -90,
+      "masters": [
+        {
+          "location": {
+            "wght": 100,
+            "ROND": 0
+          },
+          "adjustment": -135
+        },
+        {
+          "location": {
+            "wght": 100
+          },
+          "adjustment": -100
+        },
+        {
+          "location": {
+            "wght": 100,
+            "ROND": 100
+          },
+          "adjustment": -135
+        },
+        {
+          "location": {
+            "ROND": 0
+          },
+          "adjustment": -90
+        },
+        {
+          "location": {
+            "ROND": 100
+          },
+          "adjustment": -110
+        },
+        {
+          "location": {
+            "wght": 900,
+            "ROND": 0
+          },
+          "adjustment": -30
+        },
+        {
+          "location": {
+            "wght": 900
+          },
+          "adjustment": -45
+        },
+        {
+          "location": {
+            "wght": 900,
+            "ROND": 100
+          },
+          "adjustment": -65
+        }
+      ]
+    }
+  ]
+]

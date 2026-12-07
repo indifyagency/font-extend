@@ -1,0 +1,11 @@
+{
+  "п": {
+    "donor": "n",
+    "alternates": {
+      "n.alt": {
+        "glyphs": "alt/default",
+        "masters": "alt/masters.json"
+      }
+    }
+  }
+}

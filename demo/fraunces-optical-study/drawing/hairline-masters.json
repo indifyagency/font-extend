@@ -1,0 +1,23 @@
+[
+  {
+    "location": {
+      "wght": 400,
+      "opsz": 9
+    },
+    "glyphs": "hairline-400-9"
+  },
+  {
+    "location": {
+      "wght": 400,
+      "opsz": 144
+    },
+    "glyphs": "hairline-400-144"
+  },
+  {
+    "location": {
+      "wght": 900,
+      "opsz": 144
+    },
+    "glyphs": "hairline-900-144"
+  }
+]
